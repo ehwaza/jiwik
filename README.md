@@ -23,7 +23,7 @@ dans 17 langues.
 
 | dépôt | quoi |
 |---|---|
-| [iAlt555](https://github.com/ehwaza/iAlt555) | l'assistant IA français — site et console web |
+| [iAlt555](https://github.com/ehwaza/iAlt555) | l'assistant IA multilingue — site et console web |
 | [KHEPRI-7](https://github.com/ehwaza/KHEPRI-7) | la console Windows (59 langues) |
 | **jiwik** | l'encyclopédie relue par l'IA (ce dépôt) |
 | [lynx555](https://github.com/ehwaza/lynx555) | la fenêtre où l'agent travaille |
